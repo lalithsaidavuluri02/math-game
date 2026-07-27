@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Math Game Helper",
+  "description": "A simple Chrome extension demo built in your workspace.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}

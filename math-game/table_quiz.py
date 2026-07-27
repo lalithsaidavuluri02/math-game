@@ -5,16 +5,16 @@ print("Choose a table from 1 to 12, then answer each question.")
 while True:
     try:
         table = int(input("Which table do you want to practice? "))
-        if 1 <= table <= 10:
+        if 1 <= table <= 12:
             break
-        print("Please choose a number from 1 to 10.")
+        print("Please choose a number from 1 to 12.")
     except ValueError:
         print("Please type a whole number.")
 
 print(f"Great! Let's practice the {table}-times table.")
 
 score = 0
-for i in range(1, 11):
+for i in range(1, 13):
     while True:
         try:
             answer = int(input(f"{table} x {i} = "))

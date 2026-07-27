@@ -7,8 +7,35 @@ This is a simple Python math quiz for practicing multiplication tables.
 - `print_hello.py` - A basic example that prints a greeting.
 - `table_of_two.py` - A small program that prints the 2-times table.
 - `table_quiz.py` - An interactive quiz that asks the user to answer multiplication questions.
+- `trivia_game.py` - A trivia game with multiple-choice questions and categories.
 
-## How to run the quiz
+## How to run the table quiz
+
+1. Open a terminal in the `math-game` folder.
+2. Run:
+
+```bash
+python table_quiz.py
+```
+
+3. Choose a table from 1 to 10.
+4. Answer the 10 multiplication questions.
+5. At the end, the program shows how many answers you got correct.
+
+## How to run the trivia game
+
+1. Open a terminal in the `math-game` folder.
+2. Run:
+
+```bash
+python trivia_game.py
+```
+
+3. Choose a category.
+4. Answer the multiple-choice questions.
+5. At the end, the program shows your score and accuracy.
+
+## What the quiz does
 
 1. Open a terminal in the `math-game` folder.
 2. Run:
